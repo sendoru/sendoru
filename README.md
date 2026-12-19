@@ -3,14 +3,14 @@
 https://sendoru.github.io/cs-blog/
 
 <div align=center>
-  <img src="./profile/trophy.svg?v=50512435292-1"></img>
+  <img src="./profile/trophy.svg?v=50533443637-1"></img>
 </div>
 
 <div align=center>
-  <img src="./profile/stats.svg?v=50512435292-1">
+  <img src="./profile/stats.svg?v=50533443637-1">
 </div>
 <div align=center>
-  <img src="./profile/top-langs.svg?v=50512435292-1"> <br>
+  <img src="./profile/top-langs.svg?v=50533443637-1"> <br>
   <del>jupyter notebook images broke this lmao</del>
 </div>
 
